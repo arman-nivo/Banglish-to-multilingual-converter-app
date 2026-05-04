@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ভাষান্তর · Bhashāntar · مترجم</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Playfair+Display:wght@700;900&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="logo-row">
+      <div class="logo-scripts">
+        <span class="script-badge bn">বাংলা</span>
+        <span class="script-badge en">English</span>
+        <span class="script-badge ar">عربي</span>
+      </div>
+    </div>
+    <h1>ভাষান্তর</h1>
+    <p class="subtitle">Banglish · বাংলা · English · عربي — Trilingual Converter</p>
+    <div class="divider"></div>
+  </header>
+
+  <!-- Banglish Card -->
+  <div class="card" id="card-banglish">
+    <div class="card-header">
+      <div class="card-icon banglish">🔤</div>
+      <div>
+        <div class="card-title">Banglish Input</div>
+        <div class="card-desc">Type Bengali words in English letters (e.g. amader desh bangladesh)</div>
+      </div>
+    </div>
+    <div class="input-wrap">
+      <input type="text" id="banglishInput" placeholder="Type Banglish here... e.g. amar sonar bangla" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="results" id="banglishResults">
+      <div class="result-row">
+        <div class="result-label bangla"><div class="dot"></div>বাংলা</div>
+        <div class="result-value bangla" id="bnText"><span class="placeholder-text">Bengali script will appear here</span></div>
+      </div>
+      <div class="result-row">
+        <div class="result-label english"><div class="dot"></div>English</div>
+        <div class="result-value english" id="enText"><span class="placeholder-text">English text will appear here</span></div>
+      </div>
+      <div class="result-row">
+        <div class="result-label arabic"><div class="dot"></div>عربي</div>
+        <div class="result-value arabic" id="arText"><span class="placeholder-text">Arabic transliteration here</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Number Card -->
+  <div class="card" id="card-number">
+    <div class="card-header">
+      <div class="card-icon number">🔢</div>
+      <div>
+        <div class="card-title">Integer Input</div>
+        <div class="card-desc">Enter a number to see it in all three numeral systems</div>
+      </div>
+    </div>
+    <div class="input-wrap">
+      <input type="number" id="numberInput" placeholder="Enter an integer... e.g. 2024" min="-999999999" max="999999999">
+    </div>
+    <div class="results" id="numberResults">
+      <div class="result-row">
+        <div class="result-label bangla"><div class="dot"></div>বাংলা</div>
+        <div class="result-value bangla" id="bnNum"><span class="placeholder-text">Bengali numerals</span></div>
+      </div>
+      <div class="result-row">
+        <div class="result-label english"><div class="dot"></div>English</div>
+        <div class="result-value english" id="enNum"><span class="placeholder-text">English numerals</span></div>
+      </div>
+      <div class="result-row">
+        <div class="result-label arabic"><div class="dot"></div>عربي</div>
+        <div class="result-value arabic" id="arNum"><span class="placeholder-text">Arabic-Indic numerals</span></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Built for <span>বাংলাদেশ</span> · Supports Banglish → বাংলা · English · عربي
+  </footer>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
